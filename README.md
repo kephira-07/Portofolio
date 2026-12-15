@@ -1,20 +1,20 @@
-# Arielle Kouassi — Portfolio
+# Arielle Kouassi — Portfolio Data Analyst Junior
 
-Portfolio personnel présentant mon parcours et mes réalisations en développement Full-Stack, IoT et UI/UX Design.
+Portfolio personnel présentant mon parcours et mes réalisations en **Data Analysis**, **suivi territorial**, **visualisation de données** et **développement analytique** (Licence 3 Intelligence Artificielle & Big Data à l'ESGIS).
 
-**[Voir le site en ligne](#)** <!-- remplace par l'URL une fois déployé -->
+**[Voir le site en ligne](https://kephira-07.github.io/Portofolio/)**
 
 ## À propos
 
-Étudiante en Informatique à l'ESGIS (Lomé, Togo), je développe des applications web et desktop, je conçois des maquettes UI/UX, et je navigue entre systèmes embarqués/IoT et modélisation 3D.
+Étudiante en 3ème année de Licence Intelligence Artificielle & Big Data (IA-BD) à l'ESGIS (Lomé, Togo), je construis mon profil de **Data Analyst** en combinant analyse statistique, nettoyage et éthique des données, suivi territorial, tableaux de bord (Power BI, Chart.js, GA4) et documentation technique.
 
 Ce site présente :
-- **Accueil** — présentation et liens sociaux
-- **À propos** — parcours et chiffres clés
-- **Compétences** — langages, frameworks, outils par domaine
-- **Projets** — réalisations majeures (web, desktop, IoT, 3D)
-- **Certifications** — engagements et communautés (Microsoft Learn, GitHub Education, AWS, Azure)
-- **Contact** — formulaire de contact
+- **Accueil** — présentation Data Analyst et liens (GitHub, e-mail)
+- **À propos** — parcours L3 IA-BD et chiffres clés
+- **Compétences** — analyse & statistiques, visualisation, bases de données, documentation, dev web & cloud
+- **Projets** — 4 réalisations Data & Analytics (Disparités Territoriales, Aridona, Lumina GA4, Planning PostgreSQL)
+- **Certifications** — attestations (D-CLIC / OIF, Nufia AI Camp) et communautés (MLSA, GitHub Education, AWS, Azure, COTIA)
+- **Contact** — coordonnées réelles et formulaire de contact
 
 ## Design
 
@@ -72,8 +72,10 @@ Puis ouvre `http://localhost:8000`.
 
 ## Contact
 
-- Lomé, Togo
-- ESGIS — École Supérieure de Gestion, d'Informatique et des Sciences
+- Bè-Kpéhénou, Lomé, Togo
+- ESGIS — Licence 3 Intelligence Artificielle & Big Data (IA-BD)
+- E-mail : arielleahlonkoba@gmail.com
+- GitHub : https://github.com/kephira-07
 
 ---
 

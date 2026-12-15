@@ -147,10 +147,10 @@ backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 's
 
 /* ==================== TYPED TEXT ==================== */
 const roles = [
-  'Développeuse Full-Stack',
-  'Passionnée d\'IoT & Systèmes Embarqués',
-  'UI/UX Designer',
-  'Créatrice 3D & Fabrication Numérique'
+  'Data Analyst Junior',
+  'Étudiante en L3 IA & Big Data',
+  'Visualisation, KPIs & Suivi Territorial',
+  'Développeuse Web & Analytique'
 ];
 const typedEl = document.getElementById('typedText');
 let roleIndex = 0, charIndex = 0, deleting = false;
@@ -262,7 +262,7 @@ if (contactForm) {
     const subject = document.getElementById('subject').value;
     const message = document.getElementById('message').value;
     const body = `Nom: ${name}\nEmail: ${email}\n\n${message}`;
-    window.location.href = `mailto:contact@ariellepf.dev?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:arielleahlonkoba@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     formNote.textContent = 'Votre client mail va s\'ouvrir pour envoyer le message. Merci !';
     contactForm.reset();
   });
